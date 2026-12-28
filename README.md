@@ -2,8 +2,6 @@
 
 Od ponad 17 lat pracuję przy zleceniach, dokumentacji i produkcji dla klientów biznesowych, z tego blisko 13 lat we własnej firmie. Znam poligrafię, transport i obsługę floty z codziennej pracy. Na tej podstawie projektuję narzędzia, aplikacje i strony, które porządkują dokumenty, terminy i obieg informacji.
 
-**[Portfolio: 59 projektów](https://lukaszst-cz.github.io/operations-office-portfolio/portfolio.html)** · **[Zielona Marka](https://zielona-marka.pl/)** · **[lukasz.staniewicz@gmail.com](mailto:lukasz.staniewicz@gmail.com)**
-
 ## Czym się zajmuję
 
 - **Procesy i narzędzia dla firm.** Rozpisuję pracę na etapy, role i punkty kontroli, a potem zamieniam to w arkusz, formularz albo aplikację.
@@ -81,6 +79,13 @@ Strona drukarni przemysłowej: porównanie LED UV i offsetu, etapy produkcji, ka
 
 Kod tworzę z pomocą narzędzi AI. Sam odpowiadam za analizę problemu, projekt rozwiązania, sprawdzenie działania i dokumentację.
 
+## Kontakt
+
+Szukam stałej pracy w poligrafii, logistyce, obsłudze floty lub administracji (Marki, Warszawa i okolice). Przyjmuję też zlecenia na strony i proste narzędzia dla firm.
+
+- Praca: [lukasz.staniewicz@gmail.com](mailto:lukasz.staniewicz@gmail.com)
+- Strony i narzędzia dla firm: [kontakt@zielona-marka.pl](mailto:kontakt@zielona-marka.pl), [zielona-marka.pl](https://zielona-marka.pl/)
+
 ## Portfolio
 
 <table>
@@ -92,12 +97,5 @@ Znajdziesz tam 59 projektów i umiejętności, które za nimi stoją. Przy każd
 </td>
 </tr>
 </table>
-
-## Kontakt
-
-Szukam stałej pracy w poligrafii, logistyce, obsłudze floty lub administracji (Marki, Warszawa i okolice). Przyjmuję też zlecenia na strony i proste narzędzia dla firm.
-
-- Praca: [lukasz.staniewicz@gmail.com](mailto:lukasz.staniewicz@gmail.com)
-- Strony i narzędzia dla firm: [kontakt@zielona-marka.pl](mailto:kontakt@zielona-marka.pl)
 
 <sub>Projekty demonstracyjne i koncepcje powstały z własnej inicjatywy i korzystają z danych przykładowych. Nie są wdrożeniami u klientów. Przed użyciem kodu, zdjęć lub znaków sprawdź licencję w danym repozytorium.</sub>
