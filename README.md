@@ -1,67 +1,103 @@
-# Łukasz St-cz
+<img src="assets/naglowek.png" alt="Łukasz St-cz. Druk, flota i dokumenty od środka. Narzędzia, aplikacje i strony, które porządkują pracę." width="100%">
 
-**Aplikacje i strony WWW · automatyzacja pracy · dane i procesy operacyjne**
+Od ponad 17 lat pracuję przy zleceniach, dokumentacji i produkcji dla klientów biznesowych, z tego blisko 13 lat we własnej firmie. Znam poligrafię, transport i obsługę floty z codziennej pracy. Na tej podstawie projektuję narzędzia, aplikacje i strony, które porządkują dokumenty, terminy i obieg informacji.
 
-Projektuję i rozwijam praktyczne narzędzia do pracy z dokumentami, informacją i codziennymi zadaniami. Łączę doświadczenie w transporcie, flocie, obsłudze B2B oraz produkcji i DTP z programowaniem, analizą danych i projektowaniem interfejsów.
+**[CV i portfolio: 59 projektów](https://lukaszst-cz.github.io/operations-office-portfolio/cv.html)** · **[Zielona Marka](https://zielona-marka.pl/)** · **[lukasz.staniewicz@gmail.com](mailto:lukasz.staniewicz@gmail.com)**
 
-Rozwijam również **[markę Zielona Marka](https://zielona-marka.pl/)**: stronami internetowymi, modernizacją istniejących witryn, formularzami i prostymi rozwiązaniami dla firm.
+## Czym się zajmuję
 
-## Od czego zacząć
+- **Procesy i narzędzia dla firm.** Rozpisuję pracę na etapy, role i punkty kontroli, a potem zamieniam to w arkusz, formularz albo aplikację.
+- **Dokumenty i dane.** Tworzę narzędzia do odczytu skanów, sprawdzania zestawień przed wysłaniem i pilnowania terminów.
+- **Strony i aplikacje WWW.** Projektuję strony firmowe, katalogi, gazetki interaktywne, kalkulatory i aplikacje instalowane z przeglądarki (PWA).
+- **Poligrafia i skład (DTP).** Przygotowuję pliki do druku i koordynuję produkcję od zapytania do dostawy.
+- **Automatyzacja z użyciem AI.** Łączę modele AI z pocztą, kalendarzem i dokumentami. Treść zatwierdza człowiek.
 
-- **[Portfolio marki Zielona Marka](https://zielona-marka.pl/portfolio)**: strony WWW, koncepcje modernizacji, gazetki, aplikacje i arkusze. Każdy projekt ma określony status.
-- **[Portfolio zawodowe](https://lukaszst-cz.github.io/operations-office-portfolio/)**: doświadczenie operacyjne, procesy, dane, QA i rozwiązania techniczne.
-- **[Aplikacje i demonstracje](https://lukaszst-cz.github.io/operations-office-portfolio/aplikacje.html)**: publiczne narzędzia do uruchomienia, pobrania lub sprawdzenia.
+## Wybrane projekty
 
-## Aktualnie rozwijane aplikacje
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/lukaszst-cz/docpilot"><img src="assets/docpilot.jpg" alt="DocPilot, lista dokumentów z terminem i kategorią"></a>
+<h3><a href="https://github.com/lukaszst-cz/docpilot">DocPilot</a></h3>
+Program na Windows, który czyta skany i pliki PDF, wyłapuje terminy i pozwala szukać po treści. Dokumenty zostają na dysku użytkownika.<br><br>
+<b>Python, FastAPI, SQLite, OCR</b><br>Stabilne wydanie 4.0.0
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/lukaszst-cz/czy-to-sciema"><img src="assets/czy-to-sciema.jpg" alt="CzyToŚciema?, ocena podejrzanej wiadomości"></a>
+<h3><a href="https://github.com/lukaszst-cz/czy-to-sciema">CzyToŚciema?</a></h3>
+Sprawdza podejrzane wiadomości, linki i kody QR oraz tłumaczy, skąd taka ocena. Działa w przeglądarce, bez wysyłania treści.<br><br>
+<b>JavaScript, Vite, PWA, OCR, Playwright</b><br>Działająca aplikacja, nie daje gwarancji bezpieczeństwa
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/lukaszst-cz/fleet-ops-desk"><img src="assets/fleet-ops-desk.jpg" alt="Fleet Ops Desk, panel floty z kosztami"></a>
+<h3><a href="https://github.com/lukaszst-cz/fleet-ops-desk">Fleet Ops Desk</a></h3>
+Ewidencja 18 pojazdów z kosztami, najmem i leasingiem. Tylu pojazdami zarządzałem we własnej firmie.<br><br>
+<b>Python, SQLite, SQL</b><br>Aplikacja lokalna i podgląd online, dane przykładowe
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/lukaszst-cz/printflow-360"><img src="assets/printflow.jpg" alt="PrintFlow 360, status zlecenia w drukarni"></a>
+<h3><a href="https://github.com/lukaszst-cz/printflow-360">PrintFlow 360</a></h3>
+Zlecenie drukarni od zapytania do faktury: portal dla klienta i działów oraz skoroszyt z 44 powiązanymi arkuszami.<br><br>
+<b>JavaScript, PWA, Excel</b><br>Działające demo, dane przykładowe
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/lukaszst-cz/centrum-budowlane-pwa"><img src="assets/centrum-budowlane-pwa.jpg" alt="Centrum Budowlane, panel zarządzania"></a>
+<h3><a href="https://github.com/lukaszst-cz/centrum-budowlane-pwa">Centrum Budowlane PWA</a></h3>
+Zamówienia, magazyn, tartak, transport HDS i rozliczenia w jednym obiegu, z jedenastoma profilami ról.<br><br>
+<b>JavaScript, PWA, CSV, Excel</b><br><a href="https://centrum-budowlane-pwa.vercel.app/app/">Działające demo</a>, dane przykładowe
+</td>
+<td width="50%" valign="top">
+<a href="https://zielona-marka.pl/demo/uvset-360/"><img src="assets/uvset-360.jpg" alt="UVSET 360°, strona drukarni przemysłowej"></a>
+<h3><a href="https://zielona-marka.pl/demo/uvset-360/">UVSET 360°</a></h3>
+Strona drukarni przemysłowej: porównanie LED UV i offsetu, etapy produkcji, kalkulator i lista kontrolna plików do druku.<br><br>
+<b>HTML, CSS, JavaScript</b><br>Projekt koncepcyjny
+</td>
+</tr>
+</table>
 
-| Projekt | Zakres i status |
+### Pozostałe repozytoria
+
+| Projekt | Do czego służy |
 | --- | --- |
-| [Aktywnik+](https://github.com/lukaszst-cz/aktywnik-plus) | Bezpłatna PWA do rejestrowania aktywności własnej i rodzinnej. Beta 0.5.0, pilotaż; wersja szkolna wymaga dodatkowych testów i uzgodnień. |
-| [CzyToŚciema?](https://github.com/lukaszst-cz/czy-to-sciema) | Analiza podejrzanych wiadomości, linków, obrazów i QR lokalnie w przeglądarce. Wskazuje sygnały ostrzegawcze, nie gwarantuje bezpieczeństwa. |
-| [DocPilot](https://github.com/lukaszst-cz/docpilot) | Lokalna aplikacja Windows do pracy z dokumentami i OCR. Stabilne wydanie DocPilot 4.0; funkcje LifePilot pozostają w fazie preview. |
-| [Centrum Budowlane PWA](https://github.com/lukaszst-cz/centrum-budowlane-pwa) | Interaktywna demonstracja obiegu zamówień, magazynu, floty HDS, dokumentów i finansów, na danych symulacyjnych. |
+| [TransportFlow 360](https://github.com/lukaszst-cz/transportflow-360) | Zlecenie transportowe od kalkulacji do kosztu i marży. Część serwerowa: [Control Center](https://github.com/lukaszst-cz/transportflow-control-center) |
+| [WorkshopFlow 360](https://github.com/lukaszst-cz/workshopflow-360) | Obsługa warsztatu od rezerwacji do wydania auta |
+| [Document Checker](https://github.com/lukaszst-cz/document-checker) | Kontrola danych z CSV, Excela i PDF przed wysłaniem |
+| [Lead & Offer Copilot](https://github.com/lukaszst-cz/lead-offer-copilot) | Porządkowanie zapytań klientów i szkice ofert |
+| [Aktywnik+](https://github.com/lukaszst-cz/aktywnik-plus) | Dziennik aktywności dla siebie i rodziny, bezpłatny pilotaż (beta) |
 
-## Wybrane strony internetowe i koncepcje marki Zielona Marka
+## Technologie i narzędzia
 
-Poniżej są **autorskie projekty demonstracyjne**, które można obejrzeć jako działające podglądy. Nie są to potwierdzone realizacje dla wymienionych firm ani wdrożenia klientów. Pełny katalog stron, gazetek, aplikacji i arkuszy znajduje się w [portfolio marki Zielona Marka](https://zielona-marka.pl/portfolio).
-
-| Projekt | Co pokazuje | Podgląd |
-| --- | --- | --- |
-| PHU MARECKI | Hurtownia budowlana: oferta, gazetka, lista materiałów i aplikacja PWA. | [Strona](https://phu-marecki.vercel.app) · [Aplikacja](https://phu-marecki.vercel.app/app.html) |
-| BUDRIVO | Katalog materiałów budowlanych z kalkulatorem i gazetką. | [Otwórz demo](https://budrivo.vercel.app) |
-| MATERIVO | Dwa warianty strony hurtowni, premium i ekonomiczny. | [Premium](https://materivo-pro.vercel.app) · [Ekonomiczny](https://materivo-eko.vercel.app) |
-| NEXIO ELEKTRO | Serwis dla branży elektrotechnicznej i gazetka produktowa. | [Strona](https://nexio-elektro.vercel.app) · [Gazetka](https://nexio-elektro.vercel.app/gazetka.html) |
-| NAVORO HURT | Katalog hurtowy i gazetka dla odbiorców B2B. | [Otwórz demo](https://navoro-hurt-koncepcja.vercel.app) |
-| SOLIDOM | Strona firmy remontowo-budowlanej z galerią i ofertą. | [Otwórz demo](https://solidom.vercel.app) |
-| AUREA SMILE | Projekt strony kliniki stomatologicznej z podziałem na specjalizacje. | [Otwórz demo](https://aurea-smile.vercel.app) |
-| SOLIDENT | Projekt witryny gabinetu stomatologicznego z informacjami dla pacjentów. | [Otwórz demo](https://solident-mu.vercel.app) |
-| BLACK HARBOR | Koncepcja strony studia detailingu. | [Otwórz demo](https://blackharbor.vercel.app) |
-| BEATA Beauty Atelier | Strona atelier beauty z demonstracyjną rezerwacją. | [Otwórz demo](https://beata-beauty-atelier.vercel.app/) |
-| KORDON Barber Studio | Oferta salonu barberskiego, kosmetyki i pokazowe rezerwacje. | [Otwórz demo](https://kordon-barber-studio-zielona-marka.vercel.app/) |
-
-## Projekty procesowe i narzędzia dla firm
-
-| Projekt | Co można sprawdzić |
+| Obszar | Czego używam |
 | --- | --- |
-| [TransportFlow 360](https://github.com/lukaszst-cz/transportflow-360) | Demonstracyjny cykl zlecenia transportowego: wycena, flota, dokumenty, dostawa i rozliczenie. |
-| [PrintFlow 360](https://github.com/lukaszst-cz/printflow-360) | Model Order-to-Cash dla poligrafii i produkcji, portal ról, Excel i KPI. |
-| [Lead & Offer Copilot](https://github.com/lukaszst-cz/lead-offer-copilot) | Analiza zapytania, lista braków, szkic odpowiedzi i zatwierdzenie przez człowieka. |
-| [Document Checker](https://github.com/lukaszst-cz/document-checker) | Kontrola danych z CSV, Excela i PDF przed wysłaniem dokumentu. |
-| [Fleet Ops Desk](https://github.com/lukaszst-cz/fleet-ops-desk) | Lokalny przykład analizy floty, kosztów, najmu i leasingu z Pythonem i SQLite. |
+| Aplikacje i strony | HTML, CSS, JavaScript, TypeScript, React, PWA, WordPress |
+| Dane i zaplecze | Python, SQL, SQLite, REST API, Excel, CSV |
+| Wdrożenia i testy | Git, GitHub Actions, Vercel, Cloudflare Pages, GitHub Pages |
+| AI i automatyzacja | Claude Code, Codex, ChatGPT, Gemini, MCP, Make.com |
+| Druk i skład | InDesign, Illustrator, Photoshop, PDF do druku, CMYK, Pantone |
 
-W projektach demonstracyjnych stosuję dane przykładowe. **Demo, prototyp i publiczne repozytorium nie są deklaracją wdrożenia produkcyjnego u klienta.** Zakres działania i ograniczenia opisuję w poszczególnych repozytoriach.
+Kod tworzę z pomocą narzędzi AI. Sam odpowiadam za analizę problemu, projekt rozwiązania, sprawdzenie działania i dokumentację.
 
-## Podejście do pracy
+## CV i portfolio
 
-Zaczynam od zrozumienia problemu, danych i użytkownika. Rozpisuję proces, role i sytuacje wyjątkowe, a następnie dobieram rozwiązanie: arkusz, formularz, interfejs, API lub aplikację. Sprawdzam również przypadki błędne, dostępność, zachowanie na telefonie i ochronę danych.
-
-**Technologie:** Python, SQL / SQLite, C# / .NET, JavaScript, TypeScript, React, HTML / CSS, Git / GitHub Actions, Excel oraz narzędzia do automatyzacji i dokumentacji.
-
-## Autorstwo i materiały
-
-Portfolio i autorskie projekty rozwijam jako **Łukasz Staniewicz**, również pod marką Zielona Marka. Publiczne repozytorium nie oznacza automatycznie, że wszystkie pliki można dowolnie kopiować lub używać komercyjnie. Przed wykorzystaniem kodu, zdjęć, logotypów lub materiałów zewnętrznych trzeba sprawdzić licencję i prawa dotyczące danego elementu. Własne koncepcje firmowe są oznaczone jako demonstracje, bez sugerowania niepotwierdzonej współpracy z klientami.
+<table>
+<tr>
+<td width="180"><a href="https://lukaszst-cz.github.io/operations-office-portfolio/cv.html"><img src="assets/qr-cv-portfolio.png" alt="Kod QR do CV i portfolio" width="160"></a></td>
+<td>
+<b>Zeskanuj kod albo <a href="https://lukaszst-cz.github.io/operations-office-portfolio/cv.html">otwórz stronę</a>.</b><br><br>
+Znajdziesz tam przebieg pracy zawodowej, umiejętności i 59 projektów. Przy każdym jest opis prac, technologie i obecny stan.
+</td>
+</tr>
+</table>
 
 ## Kontakt
 
-- **Współpraca i strony WWW:** [kontakt@zielona-marka.pl](mailto:kontakt@zielona-marka.pl)
-- **Sprawy zawodowe:** [lukasz.staniewicz@gmail.com](mailto:lukasz.staniewicz@gmail.com)
+Szukam stałej pracy w poligrafii, logistyce, obsłudze floty lub administracji (Marki, Warszawa i okolice). Przyjmuję też zlecenia na strony i proste narzędzia dla firm.
+
+- Praca: [lukasz.staniewicz@gmail.com](mailto:lukasz.staniewicz@gmail.com)
+- Strony i narzędzia dla firm: [kontakt@zielona-marka.pl](mailto:kontakt@zielona-marka.pl)
+
+<sub>Projekty demonstracyjne i koncepcje powstały z własnej inicjatywy i korzystają z danych przykładowych. Nie są wdrożeniami u klientów. Przed użyciem kodu, zdjęć lub znaków sprawdź licencję w danym repozytorium.</sub>
