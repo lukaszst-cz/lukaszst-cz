@@ -2,7 +2,7 @@
 
 Od ponad 17 lat pracuję przy zleceniach, dokumentacji i produkcji dla klientów biznesowych, z tego blisko 13 lat we własnej firmie. Znam poligrafię, transport i obsługę floty z codziennej pracy. Na tej podstawie projektuję narzędzia, aplikacje i strony, które porządkują dokumenty, terminy i obieg informacji.
 
-**[CV i portfolio: 59 projektów](https://lukaszst-cz.github.io/operations-office-portfolio/cv.html)** · **[Zielona Marka](https://zielona-marka.pl/)** · **[lukasz.staniewicz@gmail.com](mailto:lukasz.staniewicz@gmail.com)**
+**[Portfolio: 59 projektów](https://lukaszst-cz.github.io/operations-office-portfolio/portfolio.html)** · **[Zielona Marka](https://zielona-marka.pl/)** · **[lukasz.staniewicz@gmail.com](mailto:lukasz.staniewicz@gmail.com)**
 
 ## Czym się zajmuję
 
@@ -81,14 +81,14 @@ Strona drukarni przemysłowej: porównanie LED UV i offsetu, etapy produkcji, ka
 
 Kod tworzę z pomocą narzędzi AI. Sam odpowiadam za analizę problemu, projekt rozwiązania, sprawdzenie działania i dokumentację.
 
-## CV i portfolio
+## Portfolio
 
 <table>
 <tr>
-<td width="180"><a href="https://lukaszst-cz.github.io/operations-office-portfolio/cv.html"><img src="assets/qr-cv-portfolio.png" alt="Kod QR do CV i portfolio" width="160"></a></td>
+<td width="180"><a href="https://lukaszst-cz.github.io/operations-office-portfolio/portfolio.html"><img src="assets/qr-portfolio.png" alt="Kod QR do portfolio" width="160"></a></td>
 <td>
-<b>Zeskanuj kod albo <a href="https://lukaszst-cz.github.io/operations-office-portfolio/cv.html">otwórz stronę</a>.</b><br><br>
-Znajdziesz tam przebieg pracy zawodowej, umiejętności i 59 projektów. Przy każdym jest opis prac, technologie i obecny stan.
+<b>Zeskanuj kod albo <a href="https://lukaszst-cz.github.io/operations-office-portfolio/portfolio.html">otwórz stronę</a>.</b><br><br>
+Znajdziesz tam 59 projektów i umiejętności, które za nimi stoją. Przy każdym jest opis prac, technologie i obecny stan.
 </td>
 </tr>
 </table>
