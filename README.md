@@ -8,7 +8,7 @@ Od ponad 17 lat pracuję przy zleceniach, dokumentacji i produkcji dla klientów
 
 - **Procesy i narzędzia dla firm.** Rozpisuję pracę na etapy, role i punkty kontroli, a potem zamieniam to w arkusz, formularz albo aplikację.
 - **Dokumenty i dane.** Tworzę narzędzia do odczytu skanów, sprawdzania zestawień przed wysłaniem i pilnowania terminów.
-- **Strony i aplikacje WWW.** Projektuję strony firmowe, katalogi, gazetki interaktywne, kalkulatory i aplikacje instalowane z przeglądarki (PWA).
+- **Strony i aplikacje internetowe.** Projektuję strony firmowe, katalogi, gazetki interaktywne, kalkulatory i aplikacje instalowane z przeglądarki (PWA).
 - **Poligrafia i skład (DTP).** Przygotowuję pliki do druku i koordynuję produkcję od zapytania do dostawy.
 - **Automatyzacja z użyciem AI.** Łączę modele AI z pocztą, kalendarzem i dokumentami. Treść zatwierdza człowiek.
 
